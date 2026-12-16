@@ -23,8 +23,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: will be added after second commit
-- Live Site URL: will be added after second commit
+- Solution URL: https://github.com/RogerToyoyoshi/recipe-page
+- Live Site URL: https://recipe-page-chi-two.vercel.app/
 
 ## My process
 
